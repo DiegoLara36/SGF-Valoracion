@@ -1,0 +1,9 @@
+numpy
+pandas
+yfinance
+scipy
+scikit-learn
+torch
+streamlit
+openpyxl
+matplotlib
